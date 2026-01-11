@@ -339,7 +339,7 @@ export default function Home() {
                     ))}
                   </div>
                 </div>
-              </div>
+              </div>   
 
               {/* Project 4: QuikSocial */}
               <QuikSocialProjectCard />
